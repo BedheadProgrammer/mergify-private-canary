@@ -1,0 +1,8 @@
+merge_queue:
+  mode: parallel
+  max_parallel_checks: 2
+
+queue_rules:
+  - name: default
+    merge_conditions:
+      - check-success = ci
